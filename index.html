@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhavya Chadha | Research Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .serif { font-family: 'Crimson Pro', serif; }
+        .gradient-text {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #06b6d4 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .hero-pattern {
+            background-image: radial-gradient(circle at 1px 1px, #e2e8f0 1px, transparent 0);
+            background-size: 40px 40px;
+        }
+        .scroll-reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .scroll-reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .presentation-mode {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 50;
+            background: rgba(15, 23, 42, 0.98);
+            overflow-y: auto;
+        }
+        .presentation-mode.active {
+            display: flex;
+            animation: fadeIn 0.3s ease;
+        }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        .slide {
+            display: none;
+            width: 100%;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 2rem;
+            animation: slideUp 0.5s ease;
+        }
+        .slide.active { display: block; }
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .tab-content { display: none; }
+        .tab-content.active { display: block; animation: fadeIn 0.4s ease; }
+        .stat-card {
+            background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+            border: 1px solid #e2e8f0;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-40 glass-panel border-b border-slate-200/50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-gradient-to-br from-blue-900 to-blue-600 rounded-lg flex items-center justify-center text-white font-bold text-lg shadow-lg">BC</div>
+                    <div>
+                        <span class="font-bold text-lg tracking-tight block leading-none">Bhavya Chadha</span>
+                        <span class="text-xs text-slate-500 font-medium">Research Portfolio</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#summary" class="text-sm font-medium hover:text-blue-600 transition-colors">Summary</a>
+                    <a href="#about" class="text-sm font-medium hover:text-blue-600 transition-colors">About</a>
+                    <a href="#awards" class="text-sm font-medium hover:text-blue-600 transition-colors">Achievements</a>
+                    <a href="#project1" class="text-sm font-medium hover:text-blue-600 transition-colors">Project I</a>
+                    <a href="#project2" class="text-sm font-medium hover:text-blue-600 transition-colors">Project II</a>
+                    <a href="profile.html" class="text-sm font-medium text-blue-600 hover:text-blue-800 transition-colors">Full Profile →</a>
+                </div>
+                <a href="https://github.com/bchadha09-geek/bhuvi-generic-portfolio" target="_blank" class="bg-slate-900 text-white px-5 py-2.5 rounded-full text-sm font-medium hover:bg-slate-800 transition-all flex items-center gap-2">
+                    <i data-lucide="github" class="w-4 h-4"></i>
+                    View Code
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION: Quick Summary -->
+    <section id="summary" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 hero-pattern overflow-hidden">
+        <div class="absolute inset-0 -z-10">
+            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[1000px] h-[600px] bg-blue-100 rounded-full blur-3xl opacity-40"></div>
+            <div class="absolute bottom-0 right-0 w-[800px] h-[600px] bg-cyan-100 rounded-full blur-3xl opacity-40"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid lg:grid-cols-3 gap-12 items-center">
+                <!-- Left: Key Info -->
+                <div class="lg:col-span-2 scroll-reveal">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-50 text-blue-800 text-sm font-medium mb-6 border border-blue-100">
+                        <span class="w-2 h-2 rounded-full bg-blue-600 animate-pulse"></span>
+                        Year 5 Student • NUS High School • IEEE ICHMS 2026
+                    </div>
+                    
+                    <h1 class="text-5xl lg:text-7xl font-bold leading-tight mb-6">
+                        Bhavya Chadha
+                    </h1>
+                    
+                    <p class="text-2xl text-slate-600 serif leading-relaxed mb-6 max-w-2xl">
+                        Computational researcher bridging <span class="gradient-text font-semibold">Physics</span>, <span class="gradient-text font-semibold">AI</span>, and <span class="gradient-text font-semibold">Neuroscience</span> to advance mental health assessment technologies.
+                    </p>
+                    
+                    <div class="flex flex-wrap gap-3 mb-8">
+                        <span class="px-4 py-2 bg-white border border-slate-200 rounded-full text-sm text-slate-700 shadow-sm">🧠 Emotion AI</span>
+                        <span class="px-4 py-2 bg-white border border-slate-200 rounded-full text-sm text-slate-700 shadow-sm">⚛️ Physics Olympiad</span>
+                        <span class="px-4 py-2 bg-white border border-slate-200 rounded-full text-sm text-slate-700 shadow-sm">🤖 Machine Learning</span>
+                        <span class="px-4 py-2 bg-white border border-slate-200 rounded-full text-sm text-slate-700 shadow-sm">📊 EEG Signal Processing</span>
+                    </div>
+
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+                        <div class="bg-white/80 backdrop-blur p-4 rounded-xl border border-slate-200">
+                            <div class="text-3xl font-bold text-blue-700">93.45%</div>
+                            <div class="text-xs text-slate-600 mt-1">Cross-Platform ML Accuracy</div>
+                        </div>
+                        <div class="bg-white/80 backdrop-blur p-4 rounded-xl border border-slate-200">
+                            <div class="text-3xl font-bold text-emerald-700">52-56%</div>
+                            <div class="text-xs text-slate-600 mt-1">Stress Recovery Improvement</div>
+                        </div>
+                        <div class="bg-white/80 backdrop-blur p-4 rounded-xl border border-slate-200">
+                            <div class="text-3xl font-bold text-amber-700">6th</div>
+                            <div class="text-xs text-slate-600 mt-1">Nationwide Physics League</div>
+                        </div>
+                        <div class="bg-white/80 backdrop-blur p-4 rounded-xl border border-slate-200">
+                            <div class="text-3xl font-bold text-purple-700">IEEE</div>
+                            <div class="text-xs text-slate-600 mt-1">ICHMS 2026 Accepted</div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex flex-wrap gap-4">
+                        <button onclick="scrollToSection('project1')" class="bg-blue-900 text-white px-8 py-4 rounded-full font-medium hover:bg-blue-800 transition-all flex items-center gap-2 shadow-lg">
+                            View Research
+                            <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                        </button>
+                        <a href="profile.html" class="bg-white text-slate-700 border border-slate-300 px-8 py-4 rounded-full font-medium hover:bg-slate-50 transition-all flex items-center gap-2">
+                            <i data-lucide="user" class="w-5 h-5"></i>
+                            Full Profile
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right: Quick Stats Card -->
+                <div class="scroll-reveal">
+                    <div class="bg-white rounded-3xl shadow-xl p-8 border border-slate-100 relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-32 h-32 bg-blue-100 rounded-full -mr-16 -mt-16 opacity-50"></div>
+                        
+                        <h3 class="font-bold text-slate-900 mb-6 text-lg">At a Glance</h3>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-600">
+                                    <i data-lucide="graduation-cap" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <div class="text-sm font-semibold text-slate-900">NUS High School</div>
+                                    <div class="text-xs text-slate-500">Year 5 (Class of 2026)</div>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-600">
+                                    <i data-lucide="trophy" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <div class="text-sm font-semibold text-slate-900">Singapore Physics League</div>
+                                    <div class="text-xs text-slate-500">Gold Award 2025 (6th)</div>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-full bg-purple-100 flex items-center justify-center text-purple-600">
+                                    <i data-lucide="brain" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <div class="text-sm font-semibold text-slate-900">NTU-NUS Research</div>
+                                    <div class="text-xs text-slate-500">Emotion AI & EEG Analysis</div>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-full bg-orange-100 flex items-center justify-center text-orange-600">
+                                    <i data-lucide="code" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <div class="text-sm font-semibold text-slate-900">Technical Stack</div>
+                                    <div class="text-xs text-slate-500">Python, TensorFlow, PyTorch</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-6 pt-6 border-t border-slate-100">
+                            <div class="text-xs text-slate-500 mb-2">GPA</div>
+                            <div class="flex items-center gap-2">
+                                <div class="flex-1 bg-slate-100 rounded-full h-2">
+                                    <div class="bg-blue-600 h-2 rounded-full" style="width: 98%"></div>
+                                </div>
+                                <span class="text-sm font-bold text-slate-900">~4.9/5.0</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION: Detailed -->
+    <section id="about" class="py-20 bg-white border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12">
+                <div class="lg:col-span-4 scroll-reveal">
+                    <h2 class="text-3xl font-bold mb-4 text-slate-900">About Me</h2>
+                    <div class="w-20 h-1 bg-blue-600 rounded-full mb-6"></div>
+                    <p class="text-slate-500 mb-6">Detailed background, research philosophy, and academic journey.</p>
+                    
+                    <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200">
+                        <h3 class="font-bold text-slate-900 mb-3">Core Focus Areas</h3>
+                        <ul class="space-y-2 text-sm text-slate-700">
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check-circle" class="w-4 h-4 text-blue-600"></i>
+                                Computational Neuroscience
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check-circle" class="w-4 h-4 text-blue-600"></i>
+                                Affective Computing (Emotion AI)
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check-circle" class="w-4 h-4 text-blue-600"></i>
+                                Physiological Signal Processing
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check-circle" class="w-4 h-4 text-blue-600"></i>
+                                Natural Language Processing
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check-circle" class="w-4 h-4 text-blue-600"></i>
+                                Theoretical Physics
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="lg:col-span-8 scroll-reveal">
+                    <div class="prose prose-slate prose-lg max-w-none serif text-slate-600 leading-relaxed">
+                        <p class="text-xl text-slate-800 font-medium mb-6">
+                            Curious, disciplined, and deeply analytical, I am a Year 5 student at the <strong>NUS High School of Mathematics and Science</strong> combining rigorous scientific inquiry with modern computational tools.
+                        </p>
+                        
+                        <p>
+                            I have built a reputation for intellectual independence, consistent academic excellence (GPA ≈ 4.9/5.0), and a passion for bridging physics, cognitive science, and artificial intelligence. My journey reflects balanced growth — from Olympiad achievements in physics and mathematics to applied research exploring Emotion AI and human brainwave cognition.
+                        </p>
+                        
+                        <p>
+                            Currently, I am engaged in the <strong>NTU–NUS High Research Programme (NRP Jr)</strong> under the supervision of Dr Bernard Ricardo (School of Electrical and Electronic Engineering, NTU). My project investigates the relationship between human emotional states and gamma-band brain-wave activity, using EEG-derived signals to train and validate machine-learning models for affect recognition. This involves designing data-collection protocols integrating EEG headsets with real-time stimulus response tasks, building clean EEG + facial-expression datasets, and applying deep-learning architectures (CNN + LSTM hybrids) to classify affective states.
+                        </p>
+
+                        <p>
+                            Beyond the lab, I serve as <strong>Vice-Captain of the Football CCA</strong> (2023-2024), guiding our 'B' Division team into the National School Games 2025 Round 2. I believe in the synergy between physical discipline and intellectual rigor — both require strategy, resilience, and teamwork.
+                        </p>
+
+                        <div class="bg-blue-50 border-l-4 border-blue-500 p-6 my-8 not-prose">
+                            <p class="text-blue-900 italic mb-2 font-serif text-lg">
+                                "Bhavya demonstrates an impressive combination of scientific rigour and creativity. His curiosity about the mind-machine interface sets him apart as a young innovator."
+                            </p>
+                            <p class="text-blue-700 text-sm font-medium">— Mr Jonathan Tee, 2025 Mentor</p>
+                        </div>
+
+                        <p>
+                            I enjoy solving complex problems, mentoring peers, and applying machine-learning techniques to real-world questions about human perception and mental wellness. Whether it's optimizing ensemble methods for depression detection across social media platforms or developing continuous stress-recovery indices from multimodal physiological data, I approach each challenge with methodological precision and creative problem-solving.
+                        </p>
+                    </div>
+
+                    <div class="mt-8 flex gap-4">
+                        <a href="profile.html" class="inline-flex items-center gap-2 text-blue-600 hover:text-blue-800 font-medium">
+                            View Complete Academic Profile
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AWARDS SECTION -->
+    <section id="awards" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-12 scroll-reveal">
+                <h2 class="text-3xl font-bold mb-4">Academic Achievements</h2>
+                <p class="text-slate-600">Competition honors and academic excellence (2022-2025)</p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12 items-center mb-12">
+                <div class="scroll-reveal">
+                    <img src="assets/achievements-timeline.svg" alt="Academic Achievements Timeline" class="rounded-2xl shadow-lg w-full border border-slate-200">
+                </div>
+                
+                <div class="space-y-4 scroll-reveal">
+                    <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-amber-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="trophy" class="w-6 h-6 text-amber-600"></i>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex justify-between items-start">
+                                    <div>
+                                        <h3 class="font-bold text-slate-900">Singapore Physics League (SPhL) 2025</h3>
+                                        <p class="text-emerald-700 font-semibold">Gold Award • 6th Nationwide</p>
+                                    </div>
+                                    <span class="text-xs bg-amber-100 text-amber-800 px-2 py-1 rounded">2025</span>
+                                </div>
+                                <p class="text-sm text-slate-600 mt-2">Team φ-sics π-neers • Competitive physics problem solving at national level</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-slate-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="medal" class="w-6 h-6 text-slate-600"></i>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex justify-between items-start">
+                                    <div>
+                                        <h3 class="font-bold text-slate-900">Singapore Junior Physics Olympiad</h3>
+                                        <p class="text-slate-700 font-semibold">Silver (2024, 2023) • Honourable Mention (2022)</p>
+                                    </div>
+                                    <span class="text-xs bg-slate-100 text-slate-800 px-2 py-1 rounded">2022-24</span>
+                                </div>
+                                <p class="text-sm text-slate-600 mt-2">Advanced theoretical physics and experimental methods</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="brain" class="w-6 h-6 text-orange-600"></i>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex justify-between items-start">
+                                    <div>
+                                        <h3 class="font-bold text-slate-900">Singapore Mathematical Olympiad</h3>
+                                        <p class="text-orange-700 font-semibold">Bronze Award (Open Category)</p>
+                                    </div>
+                                    <span class="text-xs bg-orange-100 text-orange-800 px-2 py-1 rounded">2024</span>
+                                </div>
+                                <p class="text-sm text-slate-600 mt-2">Advanced mathematical problem solving • Open category</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="flask-conical" class="w-6 h-6 text-blue-600"></i>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex justify-between items-start">
+                                    <div>
+                                        <h3 class="font-bold text-slate-900">NTU–NUS High Research Programme</h3>
+                                        <p class="text-blue-700 font-semibold">Emotion AI & Gamma Wave Analysis</p>
+                                    </div>
+                                    <span class="text-xs bg-blue-100 text-blue-800 px-2 py-1 rounded">2025</span>
+                                </div>
+                                <p class="text-sm text-slate-600 mt-2">CNN-LSTM models for affect recognition from EEG signals • Supervisor: Dr Bernard Ricardo</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6 scroll-reveal">
+                <div class="bg-white p-6 rounded-xl border border-slate-200 text-center">
+                    <i data-lucide="users" class="w-8 h-8 text-blue-600 mx-auto mb-3"></i>
+                    <h3 class="font-bold text-slate-900 mb-2">Leadership</h3>
+                    <p class="text-sm text-slate-600">Vice-Captain, Football CCA (2023-2024)<br>Orientation Group Leader (2025)</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl border border-slate-200 text-center">
+                    <i data-lucide="award" class="w-8 h-8 text-emerald-600 mx-auto mb-3"></i>
+                    <h3 class="font-bold text-slate-900 mb-2">Recognition</h3>
+                    <p class="text-sm text-slate-600">Edusave (Independent Schools) Yearly Award<br>NUS High Commendation Awards</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl border border-slate-200 text-center">
+                    <i data-lucide="heart-handshake" class="w-8 h-8 text-purple-600 mx-auto mb-3"></i>
+                    <h3 class="font-bold text-slate-900 mb-2">Service</h3>
+                    <p class="text-sm text-slate-600">STEM Outreach & Mentoring<br>Community Volunteering (77+ Hours)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECT I: EWI -->
+    <section id="project1" class="py-20 bg-white border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid lg:grid-cols-3 gap-12">
+                <div class="lg:col-span-2 scroll-reveal">
+                    <div class="text-blue-600 font-semibold text-sm uppercase tracking-wider mb-2">Project I • BE025</div>
+                    <h2 class="text-4xl font-bold mb-6">Emotional Workload Index</h2>
+                    <p class="text-lg text-slate-600 serif leading-relaxed mb-6">
+                        A continuous multimodal metric for stress-recovery assessment using EEG, PPG, and eye-tracking. Accepted for publication at IEEE ICHMS 2026.
+                    </p>
+                    
+                    <div class="border-b border-slate-200 mb-6">
+                        <div class="flex gap-6">
+                            <button onclick="switchTab('ewi-overview')" id="tab-ewi-overview" class="pb-4 border-b-2 border-blue-600 text-blue-900 font-medium text-sm">Overview</button>
+                            <button onclick="switchTab('ewi-methods')" id="tab-ewi-methods" class="pb-4 border-b-2 border-transparent text-slate-500 hover:text-slate-700 font-medium text-sm">Methodology</button>
+                            <button onclick="switchTab('ewi-results')" id="tab-ewi-results" class="pb-4 border-b-2 border-transparent text-slate-500 hover:text-slate-700 font-medium text-sm">Results</button>
+                        </div>
+                    </div>
+
+                    <div id="content-ewi-overview" class="tab-content active">
+                        <ul class="space-y-3 mb-6">
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check-circle" class="w-5 h-5 text-blue-600 mt-0.5 flex-shrink-0"></i>
+                                <span class="text-slate-700"><strong>20 participants</strong> in controlled stress-recovery protocol</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check-circle" class="w-5 h-5 text-blue-600 mt-0.5 flex-shrink-0"></i>
+                                <span class="text-slate-700"><strong>Multimodal sensing:</strong> Muse 2 EEG (4-channel), PPG (64Hz), Tobii Eye Tracker (60Hz)</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check-circle" class="w-5 h-5 text-blue-600 mt-0.5 flex-shrink-0"></i>
+                                <span class="text-slate-700"><strong>LCAR Framework:</strong> Load, Coordination, Arousal, Regulation components</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div id="content-ewi-methods" class="tab-content">
+                        <div class="bg-slate-50 p-6 rounded-xl border border-slate-200 mb-4">
+                            <h4 class="font-bold text-slate-900 mb-3">Signal Processing</h4>
+                            <p class="text-sm text-slate-600">Band-pass filtering (0.5-40Hz), artifact rejection (±100μV), 3s epochs with 50% overlap. Features: spectral power (δ, θ, α, β), HRV metrics (RMSSD, LF/HF), oculomotor markers.</p>
+                        </div>
+                    </div>
+
+                    <div id="content-ewi-results" class="tab-content">
+                        <div class="grid md:grid-cols-2 gap-4 mb-6">
+                            <div class="stat-card p-5 rounded-xl">
+                                <div class="text-3xl font-bold text-emerald-700">52-56%</div>
+                                <div class="text-sm text-slate-800 font-medium">EWI Reduction (Tactile)</div>
+                            </div>
+                            <div class="stat-card p-5 rounded-xl">
+                                <div class="text-3xl font-bold text-blue-700">0.30</div>
+                                <div class="text-sm text-slate-800 font-medium">Steady-State EWI vs 0.48 (Audio)</div>
+                            </div>
+                        </div>
+                        <div class="rounded-xl overflow-hidden mb-4 border border-slate-200">
+                            <img src="assets/ewi-trajectories.svg" alt="EWI Recovery Trajectories" class="w-full">
+                        </div>
+                    </div>
+
+                    <button onclick="openPresentation('ewi')" class="mt-6 bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold flex items-center gap-2 hover:bg-blue-700 transition-all">
+                        <i data-lucide="play" class="w-5 h-5"></i>
+                        View Presentation (8 Slides)
+                    </button>
+                </div>
+
+                <div class="space-y-6 scroll-reveal">
+                    <div class="rounded-2xl overflow-hidden shadow-lg border border-slate-200">
+                        <img src="assets/lcar-framework.svg" alt="LCAR Framework" class="w-full h-48 object-cover">
+                        <div class="p-4 bg-white">
+                            <div class="text-xs text-slate-500 uppercase tracking-wider mb-1">Framework</div>
+                            <div class="text-sm font-medium text-slate-900">LCAR Component Model</div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200">
+                        <h3 class="font-bold text-slate-900 mb-4">Resources</h3>
+                        <div class="space-y-3">
+                            <a href="papers/ewi-abridged.html" class="flex items-center justify-between p-3 bg-white rounded-lg border border-slate-200 hover:border-blue-300 transition-colors group">
+                                <div class="flex items-center gap-3">
+                                    <i data-lucide="file-text" class="w-5 h-5 text-blue-600"></i>
+                                    <div>
+                                        <span class="text-sm font-medium block">IEEE ICHMS Paper</span>
+                                        <span class="text-xs text-slate-500">Abridged HTML</span>
+                                    </div>
+                                </div>
+                                <i data-lucide="arrow-right" class="w-4 h-4 text-slate-400 group-hover:text-blue-600"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECT II: Depression -->
+    <section id="project2" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid lg:grid-cols-3 gap-12">
+                <div class="lg:col-span-2 order-2 lg:order-1 scroll-reveal">
+                    <div class="text-emerald-600 font-semibold text-sm uppercase tracking-wider mb-2">Project II • NLP Research</div>
+                    <h2 class="text-4xl font-bold mb-6">Cross-Platform Depression Detection</h2>
+                    
+                    <div class="border-b border-slate-200 mb-6">
+                        <div class="flex gap-6">
+                            <button onclick="switchTab('dep-overview')" id="tab-dep-overview" class="pb-4 border-b-2 border-emerald-600 text-emerald-900 font-medium text-sm">Overview</button>
+                            <button onclick="switchTab('dep-results')" id="tab-dep-results" class="pb-4 border-b-2 border-transparent text-slate-500 hover:text-slate-700 font-medium text-sm">Results</button>
+                        </div>
+                    </div>
+
+                    <div id="content-dep-overview" class="tab-content active">
+                        <p class="text-slate-600 mb-4">Hybrid ensemble combining SBERT embeddings with classical ML across 6 datasets (Reddit, Twitter, Clinical).</p>
+                        <div class="grid grid-cols-2 gap-3 mb-6">
+                            <div class="bg-white p-4 rounded-lg border border-slate-200">
+                                <div class="text-2xl font-bold text-emerald-600">180</div>
+                                <div class="text-xs text-slate-600">Ensembles Tested</div>
+                            </div>
+                            <div class="bg-white p-4 rounded-lg border border-slate-200">
+                                <div class="text-2xl font-bold text-emerald-600">93.45%</div>
+                                <div class="text-xs text-slate-600">Cross-Dataset Accuracy</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="content-dep-results" class="tab-content">
+                        <table class="w-full text-sm mb-4 bg-white rounded-lg overflow-hidden">
+                            <thead class="bg-slate-100">
+                                <tr>
+                                    <th class="text-left p-3">Dataset</th>
+                                    <th class="text-right p-3">Accuracy</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-200">
+                                <tr><td class="p-3">Depression Reddit</td><td class="p-3 text-right font-bold text-emerald-700">98.32%</td></tr>
+                                <tr><td class="p-3">Twitter Depression</td><td class="p-3 text-right font-bold">91.99%</td></tr>
+                                <tr class="bg-emerald-50"><td class="p-3 font-bold">6-Dataset Average</td><td class="p-3 text-right font-bold text-emerald-800">93.45%</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <button onclick="openPresentation('depression')" class="mt-6 bg-emerald-600 text-white px-6 py-3 rounded-lg font-semibold flex items-center gap-2 hover:bg-emerald-700 transition-all">
+                        <i data-lucide="play" class="w-5 h-5"></i>
+                        View Presentation (7 Slides)
+                    </button>
+                </div>
+
+                <div class="order-1 lg:order-2 scroll-reveal">
+                    <div class="rounded-2xl overflow-hidden shadow-lg border border-slate-200 mb-6">
+                        <img src="assets/ml-architecture.svg" alt="ML Architecture" class="w-full h-48 object-cover">
+                        <div class="p-4 bg-white">
+                            <div class="text-xs text-slate-500 uppercase tracking-wider mb-1">System Design</div>
+                            <div class="text-sm font-medium text-slate-900">Hybrid Ensemble Architecture</div>
+                        </div>
+                    </div>
+                    
+                    <a href="papers/depression-detection-abridged.html" class="flex items-center justify-between p-4 bg-white rounded-xl border border-slate-200 hover:border-emerald-300 transition-colors shadow-sm">
+                        <div class="flex items-center gap-3">
+                            <i data-lucide="file-text" class="w-5 h-5 text-emerald-600"></i>
+                            <span class="text-sm font-medium">View Research Paper</span>
+                        </div>
+                        <i data-lucide="arrow-right" class="w-4 h-4 text-slate-400"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-4 md:mb-0 text-center md:text-left">
+                <span class="text-white font-bold text-xl block">Bhavya Chadha</span>
+                <span class="text-sm">Year 5 • NUS High School</span>
+                <div class="text-xs text-slate-500 mt-1">Research Portfolio 2025</div>
+            </div>
+            <div class="flex gap-6 text-sm">
+                <a href="mailto:h2210013@nushigh.edu.sg" class="hover:text-white transition-colors">Email</a>
+                <a href="https://github.com/bchadha09-geek" class="hover:text-white transition-colors">GitHub</a>
+                <a href="profile.html" class="hover:text-white transition-colors">Full Profile</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- PRESENTATION MODAL: EWI (8 Slides) -->
+    <div id="presentation-ewi" class="presentation-mode">
+        <div class="w-full max-w-6xl mx-auto p-8">
+            <div class="flex justify-between items-center mb-8 text-white">
+                <h2 class="text-2xl font-bold">Project I: Emotional Workload Index</h2>
+                <div class="flex items-center gap-4">
+                    <span class="text-slate-400" id="slide-counter-ewi">1 / 8</span>
+                    <button onclick="closePresentation()" class="p-2 hover:bg-white/10 rounded-full">
+                        <i data-lucide="x" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-2xl min-h-[600px] relative overflow-hidden">
+                <!-- Slide 1: Title -->
+                <div class="slide active p-12">
+                    <div class="h-full flex flex-col justify-center text-center">
+                        <div class="text-blue-600 font-bold tracking-wider mb-4 uppercase">IEEE ICHMS 2026 Submission</div>
+                        <h2 class="text-5xl font-bold text-slate-900 mb-6">Emotional Workload Index (EWI)</h2>
+                        <p class="text-2xl text-slate-600 mb-8">A Continuous Multimodal Metric for Stress-Recovery Assessment</p>
+                        <div class="flex justify-center gap-8 text-sm text-slate-500">
+                            <span>Bhavya Chadha</span>
+                            <span>•</span>
+                            <span>NUS High School</span>
+                            <span>•</span>
+                            <span>BE025 Research Project</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2: The Problem -->
+                <div class="slide p-12">
+                    <h2 class="text-4xl font-bold text-slate-900 mb-8">The Binary Classification Trap</h2>
+                    <div class="grid md:grid-cols-2 gap-8 mb-8">
+                        <div class="bg-slate-50 p-6 rounded-xl border-l-4 border-slate-400">
+                            <h3 class="font-bold text-slate-900 mb-3">Current Standard</h3>
+                            <ul class="space-y-2 text-slate-700">
+                                <li>• 83.5% accuracy: Stress vs. Rest</li>
+                                <li>• Pre/post comparison only</li>
+                                <li>• Treats recovery as destination</li>
+                                <li>• Discards temporal dynamics</li>
+                            </ul>
+                        </div>
+                        <div class="bg-red-50 p-6 rounded-xl border-l-4 border-red-400">
+                            <h3 class="font-bold text-red-900 mb-3">The Critical Gap</h3>
+                            <ul class="space-y-2 text-red-800">
+                                <li>• 50.9% accuracy comparing recovery types</li>
+                                <li>• Cannot distinguish kinetic sand vs. video</li>
+                                <li>• Missing rate, depth, stability metrics</li>
+                                <li>• Clinical interventions lack granularity</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="bg-blue-50 p-6 rounded-xl text-center">
+                        <p class="text-blue-900 font-medium text-lg">"We need to measure the <em>journey</em> of recovery, not just the endpoints."</p>
+                    </div>
+                </div>
+
+                <!-- Slide 3: LCAR Framework -->
+                <div class="slide p-12">
+                    <h2 class="text-4xl font-bold text-slate-900 mb-6">The LCAR Framework</h2>
+                    <div class="grid grid-cols-2 gap-6 mb-6">
+                        <div class="bg-gradient-to-br from-blue-50 to-blue-100 p-6 rounded-2xl border border-blue-200">
+                            <div class="text-4xl font-bold text-blue-600 mb-2">L</div>
+                            <h3 class="font-bold text-lg mb-2 text-blue-900">Load</h3>
+                            <p class="text-slate-700 text-sm mb-2">Cognitive effort index</p>
+                            <ul class="text-xs text-slate-600 space-y-1">
+                                <li>• EEG: Beta/(Alpha+Theta) ratio</li>
+                                <li>• Eyes: Fixation duration</li>
+                            </ul>
+                        </div>
+                        <div class="bg-gradient-to-br from-orange-50 to-orange-100 p-6 rounded-2xl border border-orange-200">
+                            <div class="text-4xl font-bold text-orange-600 mb-2">A</div>
+                            <h3 class="font-bold text-lg mb-2 text-orange-900">Arousal</h3>
+                            <p class="text-slate-700 text-sm mb-2">Autonomic activation</p>
+                            <ul class="text-xs text-slate-600 space-y-1">
+                                <li>• PPG: LF/HF HRV ratio</li>
+                                <li>• Eyes: Gaze dispersion</li>
+                            </ul>
+                        </div>
+                        <div class="bg-gradient-to-br from-purple-50 to-purple-100 p-6 rounded-2xl border border-purple-200">
+                            <div class="text-4xl font-bold text-purple-600 mb-2">C</div>
+                            <h3 class="font-bold text-lg mb-2 text-purple-900">Coordination</h3>
+                            <p class="text-slate-700 text-sm mb-2">Cross-system coupling</p>
+                            <ul class="text-xs text-slate-600 space-y-1">
+                                <li>• EEG-PPG coherence</li>
+                                <li>• Eye-Heart rate coupling</li>
+                            </ul>
+                        </div>
+                        <div class="bg-gradient-to-br from-emerald-50 to-emerald-100 p-6 rounded-2xl border border-emerald-200">
+                            <div class="text-4xl font-bold text-emerald-600 mb-2">R</div>
+                            <h3 class="font-bold text-lg mb-2 text-emerald-900">Regulation</h3>
+                            <p class="text-slate-700 text-sm mb-2">Temporal stability</p>
+                            <ul class="text-xs text-slate-600 space-y-1">
+                                <li>• EWI variance (3-window)</li>
+                                <li>• Return to baseline rate</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="bg-slate-100 p-4 rounded-lg text-center">
+                        <p class="text-slate-700 font-mono">EWI = w₁L + w₂A + w₃C + w₄R (weighted geometric mean with participant calibration)</p>
+                    </div>
+                </div>
+
+                <!-- Slide 4: Methodology -->
+                <div class="slide p-12">
+                    <h2 class="text-4xl font-bold text-slate-900 mb-6">Experimental Protocol</h2>
+                    <div class="grid md:grid-cols-3 gap-4 mb-8">
+                        <div class="bg-red-50 p-6 rounded-xl border-2 border-red-200 text-center">
+                            <div class="w-16 h-16 mx-auto bg-red-100 rounded-full flex items-center justify-center mb-3">
+                                <span class="text-2xl font-bold text-red-600">S</span>
+                            </div>
+                            <h3 class="font-bold text-red-900 mb-2">Stress Induction</h3>
+                            <p class="text-xs text-slate-600">8 min time-constrained arithmetic + 8 min emotional sliding puzzle (frustration protocol)</p>
+                        </div>
+                        <div class="bg-blue-50 p-6 rounded-xl border-2 border-blue-200 text-center">
+                            <div class="w-16 h-16 mx-auto bg-blue-100 rounded-full flex items-center justify-center mb-3">
+                                <span class="text-2xl font-bold text-blue-600">A</span>
+                            </div>
+                            <h3 class="font-bold text-blue-900 mb-2">Recovery A</h3>
+                            <p class="text-xs text-slate-600">Nature video observation (passive attentional focus, 10 minutes)</p>
+                        </div>
+                        <div class="bg-emerald-50 p-6 rounded-xl border-2 border-emerald-200 text-center">
+                            <div class="w-16 h-16 mx-auto bg-emerald-100 rounded-full flex items-center justify-center mb-3">
+                                <span class="text-2xl font-bold text-emerald-600">T</span>
+                            </div>
+                            <h3 class="font-bold text-emerald-900 mb-2">Recovery B</h3>
+                            <p class="text-xs text-slate-600">Kinetic sand manipulation (sensorimotor engagement, 10 minutes)</p>
+                        </div>
+                    </div>
+                    <div class="bg-slate-50 p-4 rounded-lg">
+                        <h4 class="font-bold text-slate-900 mb-2">Technical Setup</h4>
+                        <div class="grid grid-cols-3 gap-4 text-sm text-slate-600">
+                            <div>• Muse 2 (4-channel EEG: AF7, AF8, TP9, TP10)</div>
+                            <div>• Polar H10 PPG (64Hz, HRV extraction)</div>
+                            <div>• Tobii Pro Nano (60Hz eye tracking)</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 5: Results Part 1 -->
+                <div class="slide p-12">
+                    <h2 class="text-4xl font-bold text-slate-900 mb-6">Results: Recovery Trajectories</h2>
+                    <div class="grid md:grid-cols-2 gap-8 mb-6">
+                        <div class="bg-slate-50 p-6 rounded-xl">
+                            <h3 class="font-bold text-slate-500 mb-4">Audiovisual Recovery</h3>
+                            <div class="space-y-3">
+                                <div class="flex justify-between">
+                                    <span class="text-sm text-slate-600">Initial Drop (1 min)</span>
+                                    <span class="font-bold text-slate-900">-18%</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-sm text-slate-600">Plateau EWI</span>
+                                    <span class="font-bold text-slate-900">0.48</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-sm text-slate-600">Stabilization Time</span>
+                                    <span class="font-bold text-slate-900">4.2 min</span>
+                                </div>
+                            </div>
+                            <p class="text-xs text-slate-500 mt-4 italic">Surface-level distraction; attentional demands persist</p>
+                        </div>
+                        <div class="bg-emerald-50 p-6 rounded-xl border-2 border-emerald-300">
+                            <h3 class="font-bold text-emerald-800 mb-4">Tactile Recovery</h3>
+                            <div class="space-y-3">
+                                <div class="flex justify-between">
+                                    <span class="text-sm text-emerald-700">Initial Drop (1 min)</span>
+                                    <span class="font-bold text-emerald-900">-34%</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-sm text-emerald-700">Steady-State EWI</span>
+                                    <span class="font-bold text-emerald-900">0.30</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-sm text-emerald-700">Stabilization Time</span>
+                                    <span class="font-bold text-emerald-900">1.8 min</span>
+                                </div>
+                            </div>
+                            <p class="text-xs text-emerald-600 mt-4 italic">Sensorimotor grounding facilitates deep unwinding</p>
+                        </div>
+                    </div>
+                    <div class="bg-blue-50 p-4 rounded-lg text-center">
+                        <p class="text-blue-900">Tactile condition achieves <strong>52-56% total EWI reduction</strong> from stress peak vs. 31-35% for audiovisual (p<0.01, paired t-test)</p>
+                    </div>
+                </div>
+
+                <!-- Slide 6: Results Part 2 -->
+                <div class="slide p-12">
+                    <h2 class="text-4xl font-bold text-slate-900 mb-6">Component-Level Analysis</h2>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4 p-4 bg-slate-50 rounded-lg">
+                            <div class="w-24 text-right font-bold text-slate-700">Load (L)</div>
+                            <div class="flex-1 bg-slate-200 rounded-full h-4">
+                                <div class="bg-blue-500 h-4 rounded-full" style="width: 85%"></div>
+                            </div>
+                            <div class="w-32 text-sm text-slate-600">85% reduction (tactile)</div>
+                        </div>
+                        <div class="flex items-center gap-4 p-4 bg-slate-50 rounded-lg">
+                            <div class="w-24 text-right font-bold text-slate-700">Arousal (A)</div>
+                            <div class="flex-1 bg-slate-200 rounded-full h-4">
+                                <div class="bg-orange-500 h-4 rounded-full" style="width: 62%"></div>
+                            </div>
+                            <div class="w-32 text-sm text-slate-600">62% reduction (tactile)</div>
+                        </div>
+                        <div class="flex items-center gap-4 p-4 bg-slate-50 rounded-lg">
+                            <div class="w-24 text-right font-bold text-slate-700">Coordination (C)</div>
+                            <div class="flex-1 bg-slate-200 rounded-full h-4">
+                                <div class="bg-purple-500 h-4 rounded-full" style="width: 78%"></div>
+                            </div>
+                            <div class="w-32 text-sm text-slate-600">78% improvement</div>
+                        </div>
+                        <div class="flex items-center gap-4 p-4 bg-slate-50 rounded-lg">
+                            <div class="w-24 text-right font-bold text-slate-700">Regulation (R)</div>
+                            <div class="flex-1 bg-slate-200 rounded-full h-4">
+                                <div class="bg-emerald-500 h-4 rounded-full" style="width: 91%"></div>
+                            </div>
+                            <div class="w-32 text-sm text-slate-600">91% faster stabilization</div>
+                        </div>
+                    </div>
+                    <div class="mt-6 p-4 bg-slate-100 rounded-lg">
+                        <p class="text-sm text-slate-700"><strong>Key Finding:</strong> Tactile interaction specifically enhances Regulation (temporal stability) and Load reduction, suggesting embodied cognition facilitates cognitive resource restoration.</p>
+                    </div>
+                </div>
+
+                <!-- Slide 7: Implications -->
+                <div class="slide p-12">
+                    <h2 class="text-4xl font-bold text-slate-900 mb-6">Applications & Future Work</h2>
+                    <div class="grid md:grid-cols-3 gap-6 mb-8">
+                        <div class="bg-blue-50 p-6 rounded-xl">
+                            <i data-lucide="monitor" class="w-8 h-8 text-blue-600 mb-4"></i>
+                            <h3 class="font-bold mb-2">Adaptive Interfaces</h3>
+                            <p class="text-sm text-slate-600">Real-time EWI monitoring to trigger micro-interventions (tactile prompts) when recovery stalls.</p>
+                        </div>
+                        <div class="bg-purple-50 p-6 rounded-xl">
+                            <i data-lucide="briefcase" class="w-8 h-8 text-purple-600 mb-4"></i>
+                            <h3 class="font-bold mb-2">Workplace Wellness</h3>
+                            <p class="text-sm text-slate-600">Replace screen-based recovery breaks with sensorimotor stations (stress pods with tactile elements).</p>
+                        </div>
+                        <div class="bg-emerald-50 p-6 rounded-xl">
+                            <i data-lucide="activity" class="w-8 h-8 text-emerald-600 mb-4"></i>
+                            <h3 class="font-bold mb-2">Clinical Screening</h3>
+                            <p class="text-sm text-slate-600">First metric quantifying recovery <em>depth</em> vs. binary classification for burnout assessment.</p>
+                        </div>
+                    </div>
+                    <div class="bg-slate-100 p-6 rounded-xl">
+                        <h4 class="font-bold text-slate-900 mb-2">Next Steps</h4>
+                        <ul class="text-sm text-slate-700 space-y-1">
+                            <li>• Extend to clinical populations (anxiety disorders, PTSD)</li>
+                            <li>• Integrate with wearable consumer devices (Apple Watch, Muse)</li>
+                            <li>• Develop closed-loop intervention system with haptic feedback</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Slide 8: Closing -->
+                <div class="slide p-12">
+                    <div class="h-full flex flex-col justify-center text-center">
+                        <h2 class="text-4xl font-bold text-slate-900 mb-6">Thank You</h2>
+                        <p class="text-xl text-slate-600 mb-8">Questions & Discussion</p>
+                        <div class="flex justify-center gap-8 text-sm text-slate-500 mb-8">
+                            <span>Bhavya Chadha</span>
+                            <span>•</span>
+                            <span>h2210013@nushigh.edu.sg</span>
+                        </div>
+                        <div class="text-sm text-slate-400">
+                            IEEE International Conference on Human-Machine Systems 2026<br>
+                            NUS High School of Mathematics & Science
+                        </div>
+                    </div>
+                </div>
+
+                <div class="absolute bottom-0 left-0 right-0 p-6 bg-slate-50 border-t border-slate-200 flex justify-between items-center">
+                    <button onclick="changeSlide('ewi', -1)" class="px-6 py-2 rounded-full border border-slate-300 hover:bg-white transition-colors">Previous</button>
+                    <button onclick="changeSlide('ewi', 1)" class="px-6 py-2 rounded-full bg-blue-900 text-white hover:bg-blue-800 transition-colors">Next</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PRESENTATION MODAL: DEPRESSION (7 Slides) -->
+    <div id="presentation-depression" class="presentation-mode">
+        <div class="w-full max-w-6xl mx-auto p-8">
+            <div class="flex justify-between items-center mb-8 text-white">
+                <h2 class="text-2xl font-bold">Project II: Depression Detection Ensemble</h2>
+                <div class="flex items-center gap-4">
+                    <span class="text-slate-400" id="slide-counter-dep">1 / 7</span>
+                    <button onclick="closePresentation()" class="p-2 hover:bg-white/10 rounded-full">
+                        <i data-lucide="x" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-2xl min-h-[600px] relative overflow-hidden">
+                <!-- Slide 1: Title -->
+                <div class="slide active p-12">
+                    <div class="h-full flex flex-col justify-center text-center">
+                        <div class="text-emerald-600 font-bold tracking-wider mb-4 uppercase">Cross-Platform NLP Research</div>
+                        <h2 class="text-5xl font-bold text-slate-900 mb-6">Depression Detection via Hybrid Ensembles</h2>
+                        <p class="text-2xl text-slate-600 mb-8">Generalizable Mental Health Screening Across Reddit, Twitter, and Clinical Text</p>
+                        <div class="flex justify-center gap-8 text-sm text-slate-500">
+                            <span>Bhavya Chadha</span>
+                            <span>•</span>
+                            <span>NUS High School</span>
+                            <span>•</span>
+                            <span>Independent Research</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2: The Scale -->
+                <div class="slide p-12">
+                    <h2 class="text-4xl font-bold text-slate-900 mb-8">The Global Challenge</h2>
+                    <div class="grid md:grid-cols-3 gap-6 mb-8">
+                        <div class="bg-slate-50 p-6 rounded-xl text-center">
+                            <div class="text-4xl font-bold text-emerald-600 mb-2">280M</div>
+                            <div class="text-sm text-slate-600">People worldwide with depression</div>
+                        </div>
+                        <div class="bg-slate-50 p-6 rounded-xl text-center">
+                            <div class="text-4xl font-bold text-orange-600 mb-2">76%</div>
+                            <div class="text-sm text-slate-600">Never receive formal diagnosis</div>
+                        </div>
+                        <div class="bg-slate-50 p-6 rounded-xl text-center">
+                            <div class="text-4xl font-bold text-blue-600 mb-2">4.3%</div>
+                            <div class="text-sm text-slate-600">Global population affected</div>
+                        </div>
+                    </div>
+                    <div class="bg-red-50 p-6 rounded-xl border-l-4 border-red-400">
+                        <h3 class="font-bold text-red-900 mb-2">The Screening Gap</h3>
+                        <p class="text-slate-700">Barriers include stigma, cost, and access to clinical assessment. Digital traces in language offer scalable screening opportunities, but models fail to generalize across platforms due to vocabulary divergence, length constraints, and community norms.</p>
+                    </div>
+                </div>
+
+                <!-- Slide 3: Architecture -->
+                <div class="slide p-12">
+                    <h2 class="text-4xl font-bold text-slate-900 mb-6">Dual Representation Strategy</h2>
+                    <div class="grid md:grid-cols-2 gap-8 mb-6">
+                        <div class="bg-blue-50 p-6 rounded-xl border-2 border-blue-200">
+                            <h3 class="font-bold text-blue-900 mb-3 text-lg">SBERT Embeddings</h3>
+                            <div class="space-y-2 text-sm text-slate-700 mb-4">
+                                <p><strong>Model:</strong> all-MiniLM-L6-v2 (Sentence-BERT)</p>
+                                <p><strong>Output:</strong> Dense 768-dim vectors</p>
+                                <p><strong>Strength:</strong> Semantic similarity, context awareness</p>
+                                <p><strong>Best Classifier:</strong> RBF-SVM (C=10, γ=0.01)</p>
+                            </div>
+                            <div class="text-xs text-blue-800 bg-blue-100 p-2 rounded">
+                                Captures: "I feel empty" ≈ "Nothing brings joy anymore"
+                            </div>
+                        </div>
+                        <div class="bg-orange-50 p-6 rounded-xl border-2 border-orange-200">
+                            <h3 class="font-bold text-orange-900 mb-3 text-lg">TF-IDF Features</h3>
+                            <div class="space-y-2 text-sm text-slate-700 mb-4">
+                                <p><strong>Vectorizer:</strong> max_features=10,000, ngrams(1,2)</p>
+                                <p><strong>Output:</strong> Sparse lexical vectors</p>
+                                <p><strong>Strength:</strong> Specific keyword detection</p>
+                                <p><strong>Best Classifiers:</strong> Linear SVM, Complement NB</p>
+                            </div>
+                            <div class="text-xs text-orange-800 bg-orange-100 p-2 rounded">
+                                Detects: "insomnia," "worthless," "fatigue" (clinical markers)
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-slate-100 p-4 rounded-lg text-center">
+                        <p class="text-slate-700 font-medium">Innovation: Classifier-specific feature pairing rather than concatenation</p>
+                    </div>
+                </div>
+
+                <!-- Slide 4: Results -->
+                <div class="slide p-12">
+                    <h2 class="text-4xl font-bold text-slate-900 mb-6">Cross-Dataset Performance</h2>
+                    <div class="overflow-x-auto mb-6">
+                        <table class="w-full text-sm bg-white rounded-lg shadow-sm">
+                            <thead class="bg-slate-100">
+                                <tr>
+                                    <th class="text-left p-3">Dataset</th>
+                                    <th class="text-center p-3">Source</th>
+                                    <th class="text-center p-3">N</th>
+                                    <th class="text-right p-3">Accuracy</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-200">
+                                <tr>
+                                    <td class="p-3">Depression Reddit Cleaned</td>
+                                    <td class="p-3 text-center"><span class="text-xs bg-orange-100 text-orange-800 px-2 py-1 rounded">Reddit</span></td>
+                                    <td class="p-3 text-center">7,700</td>
+                                    <td class="p-3 text-right font-bold text-emerald-700">98.32%</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3">Mental Health Corpus</td>
+                                    <td class="p-3 text-center"><span class="text-xs bg-purple-100 text-purple-800 px-2 py-1 rounded">Mixed</span></td>
+                                    <td class="p-3 text-center">14,000</td>
+                                    <td class="p-3 text-right font-bold">93.50%</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3">Twitter Depression</td>
+                                    <td class="p-3 text-center"><span class="text-xs bg-blue-100 text-blue-800 px-2 py-1 rounded">Twitter</span></td>
+                                    <td class="p-3 text-center">8,000</td>
+                                    <td class="p-3 text-right font-bold">91.99%</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3">LT-EDI 2022 (Clinical)</td>
+                                    <td class="p-3 text-center"><span class="text-xs bg-emerald-100 text-emerald-800 px-2 py-1 rounded">Clinical</span></td>
+                                    <td class="p-3 text-center">3,200</td>
+                                    <td class="p-3 text-right font-bold">92.70%</td>
+                                </tr>
+                                <tr class="bg-emerald-50 font-bold">
+                                    <td class="p-3">Macro Average</td>
+                                    <td class="p-3 text-center">-</td>
+                                    <td class="p-3 text-center">45k+</td>
+                                    <td class="p-3 text-right text-emerald-800">93.45%</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="bg-blue-50 p-4 rounded-lg text-center">
+                        <p class="text-blue-900">Outperforms single-platform models by <strong>6.25 percentage points</strong></p>
+                    </div>
+                </div>
+
+                <!-- Slide 5: Ensemble -->
+                <div class="slide p-12">
+                    <h2 class="text-4xl font-bold text-slate-900 mb-6">Ensemble Architecture</h2>
+                    <div class="bg-slate-50 p-8 rounded-xl mb-6">
+                        <div class="flex justify-center items-center gap-4 mb-8">
+                            <div class="bg-white p-4 rounded-lg shadow-md text-center w-40">
+                                <div class="font-bold text-blue-900">SBERT + RBF-SVM</div>
+                                <div class="text-xs text-slate-500 mb-2">Semantic Features</div>
+                                <div class="text-xs font-bold text-emerald-600">Weight: 0.5</div>
+                            </div>
+                            <div class="text-slate-400 text-2xl">+</div>
+                            <div class="bg-white p-4 rounded-lg shadow-md text-center w-40">
+                                <div class="font-bold text-orange-900">TF-IDF + Linear SVM</div>
+                                <div class="text-xs text-slate-500 mb-2">Lexical Features</div>
+                                <div class="text-xs font-bold text-emerald-600">Weight: 0.3</div>
+                            </div>
+                            <div class="text-slate-400 text-2xl">+</div>
+                            <div class="bg-white p-4 rounded-lg shadow-md text-center w-40">
+                                <div class="font-bold text-emerald-900">TF-IDF + NB</div>
+                                <div class="text-xs text-slate-500 mb-2">Probabilistic</div>
+                                <div class="text-xs font-bold text-emerald-600">Weight: 0.2</div>
+                            </div>
+                        </div>
+                        <div class="flex justify-center">
+                            <div class="bg-emerald-600 text-white px-8 py-3 rounded-full font-bold shadow-lg">
+                                Soft Voting Fusion → 93.45% Accuracy
+                            </div>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-3 gap-4 text-center">
+                        <div class="p-4 bg-emerald-50 rounded-lg">
+                            <div class="text-2xl font-bold text-emerald-700">180</div>
+                            <div class="text-xs text-slate-600">Configurations tested</div>
+                        </div>
+                        <div class="p-4 bg-emerald-50 rounded-lg">
+                            <div class="text-2xl font-bold text-emerald-700">Top 10</div>
+                            <div class="text-xs text-slate-600">Selected via cross-validation</div>
+                        </div>
+                        <div class="p-4 bg-emerald-50 rounded-lg">
+                            <div class="text-2xl font-bold text-emerald-700">Soft Vote</div>
+                            <div class="text-xs text-slate-600">Probability-weighted fusion</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 6: Ethics -->
+                <div class="slide p-12">
+                    <h2 class="text-4xl font-bold text-slate-900 mb-6">Ethical Considerations</h2>
+                    <div class="grid md:grid-cols-2 gap-8 mb-8">
+                        <div class="bg-red-50 p-6 rounded-xl border-l-4 border-red-400">
+                            <h3 class="font-bold text-red-900 mb-3">Limitations</h3>
+                            <ul class="space-y-2 text-sm text-slate-700">
+                                <li>• Screening tool, not diagnostic instrument</li>
+                                <li>• Potential bias in training data (English-only)</li>
+                                <li>• Privacy concerns with social media data</li>
+                                <li>• False positive risks in high-stakes contexts</li>
+                            </ul>
+                        </div>
+                        <div class="bg-blue-50 p-6 rounded-xl border-l-4 border-blue-400">
+                            <h3 class="font-bold text-blue-900 mb-3">Safeguards</h3>
+                            <ul class="space-y-2 text-sm text-slate-700">
+                                <li>• Human-in-the-loop verification required</li>
+                                <li>• Anonymization protocols for all data</li>
+                                <li>• Clear labeling: "Potential risk detected"</li>
+                                <li>• Referral to clinical professionals only</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="bg-slate-100 p-6 rounded-xl">
+                        <h3 class="font-bold text-slate-900 mb-3">Future Work</h3>
+                        <div class="grid grid-cols-3 gap-4 text-sm text-slate-700">
+                            <div>• Multilingual extension (mBERT)</div>
+                            <div>• Temporal modeling (LSTM)</div>
+                            <div>• Crisis helpline API integration</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 7: Closing -->
+                <div class="slide p-12">
+                    <div class="h-full flex flex-col justify-center text-center">
+                        <h2 class="text-4xl font-bold text-slate-900 mb-6">Thank You</h2>
+                        <p class="text-xl text-slate-600 mb-8">Cross-Platform Depression Detection via Hybrid Ensembles</p>
+                        <div class="flex justify-center gap-8 text-sm text-slate-500 mb-8">
+                            <span>Bhavya Chadha</span>
+                            <span>•</span>
+                            <span>h2210013@nushigh.edu.sg</span>
+                        </div>
+                        <div class="text-sm text-slate-400">
+                            NUS High School of Mathematics & Science<br>
+                            Independent Research Project 2024-2025
+                        </div>
+                    </div>
+                </div>
+
+                <div class="absolute bottom-0 left-0 right-0 p-6 bg-slate-50 border-t border-slate-200 flex justify-between items-center">
+                    <button onclick="changeSlide('depression', -1)" class="px-6 py-2 rounded-full border border-slate-300 hover:bg-white transition-colors">Previous</button>
+                    <button onclick="changeSlide('depression', 1)" class="px-6 py-2 rounded-full bg-emerald-800 text-white hover:bg-emerald-700 transition-colors">Next</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Initialize icons
+        lucide.createIcons();
+        
+        // Tab switching
+        function switchTab(tabName) {
+            document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+            document.querySelectorAll('[id^="tab-"]').forEach(el => {
+                el.classList.remove('border-blue-600', 'text-blue-900', 'border-emerald-600', 'text-emerald-900');
+                el.classList.add('border-transparent', 'text-slate-500');
+            });
+            document.getElementById('content-' + tabName).classList.add('active');
+            const tab = document.getElementById('tab-' + tabName);
+            tab.classList.remove('border-transparent', 'text-slate-500');
+            if (tabName.includes('ewi')) tab.classList.add('border-blue-600', 'text-blue-900');
+            else tab.classList.add('border-emerald-600', 'text-emerald-900');
+        }
+
+        // Presentation handling
+        let currentEWI = 1;
+        let currentDep = 1;
+        const totalEWI = 8;
+        const totalDep = 7;
+
+        function openPresentation(type) {
+            document.getElementById('presentation-' + type).classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function closePresentation() {
+            document.querySelectorAll('.presentation-mode').forEach(el => el.classList.remove('active'));
+            document.body.style.overflow = '';
+        }
+        
+        function changeSlide(type, direction) {
+            if (type === 'ewi') {
+                const slides = document.querySelectorAll('#presentation-ewi .slide');
+                slides[currentEWI - 1].classList.remove('active');
+                currentEWI += direction;
+                if (currentEWI > totalEWI) currentEWI = 1;
+                if (currentEWI < 1) currentEWI = totalEWI;
+                slides[currentEWI - 1].classList.add('active');
+                document.getElementById('slide-counter-ewi').textContent = currentEWI + ' / ' + totalEWI;
+            } else {
+                const slides = document.querySelectorAll('#presentation-depression .slide');
+                slides[currentDep - 1].classList.remove('active');
+                currentDep += direction;
+                if (currentDep > totalDep) currentDep = 1;
+                if (currentDep < 1) currentDep = totalDep;
+                slides[currentDep - 1].classList.add('active');
+                document.getElementById('slide-counter-dep').textContent = currentDep + ' / ' + totalDep;
+            }
+        }
+
+        // Scroll animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('active'); });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.scroll-reveal').forEach((el) => observer.observe(el));
+        
+        function scrollToSection(id) {
+            document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+        }
+        
+        document.addEventListener('keydown', (e) => { 
+            if (e.key === 'Escape') closePresentation(); 
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" style="background:#ffffff">
+  <!-- Title -->
+  <text x="400" y="40" text-anchor="middle" font-family="Arial" font-size="22" font-weight="bold" fill="#1e293b">LCAR Framework: Four Components of Emotional Workload</text>
+  <text x="400" y="70" text-anchor="middle" font-family="Arial" font-size="14" fill="#64748b">Integration into Emotional Workload Index (EWI)</text>
+  
+  <!-- Load Box -->
+  <rect x="50" y="120" width="320" height="180" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="210" y="160" text-anchor="middle" font-family="Arial" font-size="32" font-weight="bold" fill="#2563eb">L</text>
+  <text x="210" y="190" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#1e40af">LOAD</text>
+  <text x="210" y="215" text-anchor="middle" font-family="Arial" font-size="13" fill="#1e40af">Cognitive Effort Index</text>
+  <text x="210" y="245" text-anchor="middle" font-family="Arial" font-size="12" fill="#334155">• EEG: β/(α+θ) ratio</text>
+  <text x="210" y="265" text-anchor="middle" font-family="Arial" font-size="12" fill="#334155">• Eyes: Fixation duration</text>
+  <text x="210" y="285" text-anchor="middle" font-family="Arial" font-size="12" fill="#334155">• Frontal asymmetry</text>
+  
+  <!-- Arousal Box -->
+  <rect x="430" y="120" width="320" height="180" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+  <text x="590" y="160" text-anchor="middle" font-family="Arial" font-size="32" font-weight="bold" fill="#ea580c">A</text>
+  <text x="590" y="190" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#9a3412">AROUSAL</text>
+  <text x="590" y="215" text-anchor="middle" font-family="Arial" font-size="13" fill="#9a3412">Autonomic Activation</text>
+  <text x="590" y="245" text-anchor="middle" font-family="Arial" font-size="12" fill="#334155">• PPG: LF/HF HRV ratio</text>
+  <text x="590" y="265" text-anchor="middle" font-family="Arial" font-size="12" fill="#334155">• Heart rate variability</text>
+  <text x="590" y="285" text-anchor="middle" font-family="Arial" font-size="12" fill="#334155">• Gaze dispersion</text>
+  
+  <!-- Coordination Box -->
+  <rect x="50" y="340" width="320" height="180" rx="10" fill="#f3e8ff" stroke="#9333ea" stroke-width="2"/>
+  <text x="210" y="380" text-anchor="middle" font-family="Arial" font-size="32" font-weight="bold" fill="#9333ea">C</text>
+  <text x="210" y="410" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#6b21a8">COORDINATION</text>
+  <text x="210" y="435" text-anchor="middle" font-family="Arial" font-size="13" fill="#6b21a8">Cross-System Coupling</text>
+  <text x="210" y="465" text-anchor="middle" font-family="Arial" font-size="12" fill="#334155">• EEG-PPG coherence</text>
+  <text x="210" y="485" text-anchor="middle" font-family="Arial" font-size="12" fill="#334155">• Eye-heart rate coupling</text>
+  <text x="210" y="505" text-anchor="middle" font-family="Arial" font-size="12" fill="#334155">• Cross-modal correlation</text>
+  
+  <!-- Regulation Box -->
+  <rect x="430" y="340" width="320" height="180" rx="10" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+  <text x="590" y="380" text-anchor="middle" font-family="Arial" font-size="32" font-weight="bold" fill="#059669">R</text>
+  <text x="590" y="410" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#065f46">REGULATION</text>
+  <text x="590" y="435" text-anchor="middle" font-family="Arial" font-size="13" fill="#065f46">Temporal Stability</text>
+  <text x="590" y="465" text-anchor="middle" font-family="Arial" font-size="12" fill="#334155">• EWI variance (3-window)</text>
+  <text x="590" y="485" text-anchor="middle" font-family="Arial" font-size="12" fill="#334155">• Return to baseline rate</text>
+  <text x="590" y="505" text-anchor="middle" font-family="Arial" font-size="12" fill="#334155">• Homeostatic control</text>
+  
+  <!-- Center Circle -->
+  <circle cx="400" cy="310" r="70" fill="#1e293b" stroke="#0f172a" stroke-width="3"/>
+  <text x="400" y="300" text-anchor="middle" font-family="Arial" font-size="24" font-weight="bold" fill="white">EWI</text>
+  <text x="400" y="330" text-anchor="middle" font-family="Arial" font-size="16" fill="#94a3b8">0 — 1</text>
+  
+  <!-- Connecting Lines -->
+  <line x1="210" y1="300" x2="330" y2="310" stroke="#64748b" stroke-width="2"/>
+  <line x1="590" y1="300" x2="470" y2="310" stroke="#64748b" stroke-width="2"/>
+  <line x1="210" y1="340" x2="330" y2="310" stroke="#64748b" stroke-width="2"/>
+  <line x1="590" y1="340" x2="470" y2="310" stroke="#64748b" stroke-width="2"/>
+  
+  <!-- Formula -->
+  <text x="400" y="570" text-anchor="middle" font-family="Courier New" font-size="14" fill="#475569" font-style="italic">EWI = w₁L + w₂A + w₃C + w₄R (Weighted Geometric Mean)</text>
+  <text x="400" y="590" text-anchor="middle" font-family="Arial" font-size="11" fill="#64748b">Updated every 3 seconds with 50% overlap | Participant-specific calibration</text>
+</svg>

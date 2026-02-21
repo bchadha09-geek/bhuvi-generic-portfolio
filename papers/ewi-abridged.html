@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EWI Paper - Abridged Version</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <style>body { font-family: 'Inter', sans-serif; } .serif { font-family: 'Crimson Pro', serif; }</style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+    <div class="max-w-4xl mx-auto px-6 py-12">
+        <a href="../index.html#resources" class="text-blue-600 hover:text-blue-800 mb-6 inline-block">← Back to Portfolio</a>
+        
+        <header class="mb-12 border-b border-slate-200 pb-8">
+            <div class="text-blue-600 font-semibold text-sm uppercase tracking-wider mb-2">IEEE ICHMS 2026 | Abridged Version</div>
+            <h1 class="text-4xl font-bold text-slate-900 mb-4">Emotional Workload Index: A Continuous Multimodal Metric for Stress-Recovery Assessment</h1>
+            <div class="text-slate-600">
+                <p class="font-medium">Bhavya Chadha</p>
+                <p class="text-sm">NUS High School of Mathematics and Science, Singapore</p>
+                <p class="text-sm mt-2 text-slate-500">Full paper available upon request</p>
+            </div>
+        </header>
+
+        <div class="prose prose-slate max-w-none serif text-lg leading-relaxed">
+            <div class="bg-blue-50 p-6 rounded-xl mb-8 border-l-4 border-blue-500">
+                <h2 class="text-xl font-bold text-blue-900 mt-0 mb-2">Abstract</h2>
+                <p class="text-blue-900 mb-0">Traditional stress assessment relies on binary classification (stressed/rest) or pre/post comparisons, discarding critical temporal dynamics of recovery. We present the Emotional Workload Index (EWI), a continuous 0-1 metric derived from EEG, PPG, and eye-tracking signals. Using the LCAR framework (Load, Coordination, Arousal, Regulation), EWI decomposes emotional workload into four complementary components. In a controlled study with 20 participants, tactile recovery (kinetic sand) achieved significantly deeper unwinding (EWI 0.30) compared to audiovisual methods (EWI 0.48), with 52-56% total reduction from stress peaks.</p>
+            </div>
+
+            <h2 class="text-2xl font-bold text-slate-900 mt-8 mb-4">1. Introduction</h2>
+            <p>Current machine learning approaches achieve 83.5% accuracy in distinguishing stress from rest states, yet fail to differentiate recovery modalities (50.9% accuracy). This binary approach discards essential temporal information: the <em>rate</em> of physiological unwinding, the <em>depth</em> of recovery, and the <em>stability</em> of the restored state.</p>
+            
+            <p>We introduce EWI as a continuous trajectory metric that treats recovery as a dynamic process rather than a destination. By integrating multimodal physiological signals, EWI provides real-time quantification of emotional workload suitable for adaptive intervention systems.</p>
+
+            <h2 class="text-2xl font-bold text-slate-900 mt-8 mb-4">2. The LCAR Framework</h2>
+            <p>EWI decomposes emotional workload through four components:</p>
+            
+            <div class="grid md:grid-cols-2 gap-4 my-6 not-prose">
+                <div class="bg-white p-4 rounded-lg border border-slate-200 shadow-sm">
+                    <h3 class="font-bold text-blue-900 mb-2">Load (L)</h3>
+                    <p class="text-sm text-slate-600">Cognitive effort via EEG beta/alpha+theta ratios and oculomotor fixation duration.</p>
+                </div>
+                <div class="bg-white p-4 rounded-lg border border-slate-200 shadow-sm">
+                    <h3 class="font-bold text-orange-900 mb-2">Arousal (A)</h3>
+                    <p class="text-sm text-slate-600">Autonomic activation through PPG-derived HRV metrics (LF/HF ratio) and gaze dispersion.</p>
+                </div>
+                <div class="bg-white p-4 rounded-lg border border-slate-200 shadow-sm">
+                    <h3 class="font-bold text-purple-900 mb-2">Coordination (C)</h3>
+                    <p class="text-sm text-slate-600">Cross-system coupling measuring EEG-PPG coherence and eye-heart rate synchronization.</p>
+                </div>
+                <div class="bg-white p-4 rounded-lg border border-slate-200 shadow-sm">
+                    <h3 class="font-bold text-emerald-900 mb-2">Regulation (R)</h3>
+                    <p class="text-sm text-slate-600">Temporal stability via EWI variance over sliding windows and return-to-baseline rates.</p>
+                </div>
+            </div>
+
+            <p>Components integrate via weighted geometric mean with participant-specific calibration: <br>
+            <code class="bg-slate-100 px-2 py-1 rounded text-sm">EWI = w₁L + w₂A + w₃C + w₄R</code></p>
+
+            <h2 class="text-2xl font-bold text-slate-900 mt-8 mb-4">3. Methodology</h2>
+            <p><strong>Participants:</strong> 20 male NUS High School students (ages 16-18).</p>
+            
+            <p><strong>Protocol:</strong> Three-phase experiment consisting of:</p>
+            <ol class="list-decimal pl-5 space-y-2">
+                <li><strong>Stress Induction (8 min):</strong> Time-constrained arithmetic and impossible sliding puzzle</li>
+                <li><strong>Recovery A (10 min):</strong> Nature video observation (passive attention)</li>
+                <li><strong>Recovery B (10 min):</strong> Kinetic sand manipulation (sensorimotor engagement)</li>
+            </ol>
+
+            <p><strong>Instrumentation:</strong> Muse 2 EEG (4-channel), Polar H10 PPG (64Hz), Tobii Pro Nano eye-tracking (60Hz). Signal processing employed 3-second epochs with 50% overlap, band-pass filtering (0.5-40Hz), and z-score normalization.</p>
+
+            <h2 class="text-2xl font-bold text-slate-900 mt-8 mb-4">4. Key Results</h2>
+            <p>Tactile recovery demonstrated superior physiological unwinding across all LCAR components:</p>
+            
+            <div class="bg-slate-100 p-6 rounded-xl my-6 not-prose">
+                <table class="w-full text-sm">
+                    <thead>
+                        <tr class="border-b border-slate-300">
+                            <th class="text-left py-2">Metric</th>
+                            <th class="text-center py-2">Audiovisual</th>
+                            <th class="text-center py-2">Tactile</th>
+                            <th class="text-center py-2">Improvement</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-b border-slate-200">
+                            <td class="py-2">Steady-State EWI</td>
+                            <td class="text-center font-mono">0.48</td>
+                            <td class="text-center font-mono text-emerald-700 font-bold">0.30</td>
+                            <td class="text-center text-emerald-700">37.5% lower</td>
+                        </tr>
+                        <tr class="border-b border-slate-200">
+                            <td class="py-2">Total Reduction</td>
+                            <td class="text-center">31-35%</td>
+                            <td class="text-center text-emerald-700 font-bold">52-56%</td>
+                            <td class="text-center text-emerald-700">+60% improvement</td>
+                        </tr>
+                        <tr>
+                            <td class="py-2">Stabilization Time</td>
+                            <td class="text-center">4.2 min</td>
+                            <td class="text-center text-emerald-700 font-bold">1.8 min</td>
+                            <td class="text-center text-emerald-700">2.3× faster</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p>Statistical significance confirmed via paired t-test (p < 0.01). Notably, tactile intervention specifically enhanced Regulation (temporal stability) and Load reduction, suggesting embodied cognition facilitates cognitive resource restoration.</p>
+
+            <h2 class="text-2xl font-bold text-slate-900 mt-8 mb-4">5. Implications</h2>
+            <p>EWI enables adaptive wellness systems that trigger micro-interventions based on recovery trajectory rather than binary stress states. Workplace applications suggest replacing screen-based breaks with tactile recovery stations. Clinical applications offer the first continuous metric for quantifying burnout recovery depth.</p>
+
+            <div class="bg-amber-50 border-l-4 border-amber-400 p-4 my-6">
+                <p class="text-sm text-amber-900 mb-0"><strong>Note:</strong> This is an abridged version. For full methodology, statistical appendices, and proprietary fusion algorithms, please contact the author.</p>
+            </div>
+        </div>
+
+        <footer class="mt-12 pt-8 border-t border-slate-200 text-center text-slate-500 text-sm">
+            <p>© 2025 Bhavya Chadha | NUS High School</p>
+            <p class="mt-1">Full paper accepted at IEEE International Conference on Human-Machine Systems (ICHMS) 2026</p>
+        </footer>
+    </div>
+</body>
+</html>

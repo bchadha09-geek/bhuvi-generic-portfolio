@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" style="background:#f8fafc">
+  <!-- Title -->
+  <text x="450" y="30" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold" fill="#1e293b">Academic & Competition Achievements</text>
+  <text x="450" y="55" text-anchor="middle" font-family="Arial" font-size="13" fill="#64748b">NUS High School of Mathematics & Science (2022-2027)</text>
+  
+  <!-- Timeline Base -->
+  <line x1="100" y1="200" x2="800" y2="200" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round"/>
+  
+  <!-- Years -->
+  <line x1="180" y1="190" x2="180" y2="210" stroke="#64748b" stroke-width="3"/>
+  <text x="180" y="235" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="#334155">2022</text>
+  
+  <line x1="340" y1="190" x2="340" y2="210" stroke="#64748b" stroke-width="3"/>
+  <text x="340" y="235" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="#334155">2023</text>
+  
+  <line x1="500" y1="190" x2="500" y2="210" stroke="#64748b" stroke-width="3"/>
+  <text x="500" y="235" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="#334155">2024</text>
+  
+  <line x1="660" y1="190" x2="660" y2="210" stroke="#64748b" stroke-width="3"/>
+  <text x="660" y="235" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="#334155">2025</text>
+  
+  <!-- 2022 Events -->
+  <circle cx="180" cy="150" r="8" fill="#f97316" stroke="white" stroke-width="2"/>
+  <text x="180" y="130" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold" fill="#334155">SJPO 2022</text>
+  <text x="180" y="115" text-anchor="middle" font-family="Arial" font-size="9" fill="#64748b">Honourable Mention</text>
+  
+  <circle cx="180" cy="280" r="8" fill="#3b82f6" stroke="white" stroke-width="2"/>
+  <text x="180" y="310" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold" fill="#334155">Class Mentor</text>
+  <text x="180" y="325" text-anchor="middle" font-family="Arial" font-size="9" fill="#64748b">Representative</text>
+  
+  <!-- 2023 Events -->
+  <circle cx="340" cy="140" r="8" fill="#f97316" stroke="white" stroke-width="2"/>
+  <text x="340" y="120" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold" fill="#334155">SJPO 2023</text>
+  <text x="340" y="105" text-anchor="middle" font-family="Arial" font-size="9" fill="#64748b">Silver + Team HM</text>
+  
+  <circle cx="340" cy="280" r="8" fill="#10b981" stroke="white" stroke-width="2"/>
+  <text x="340" y="310" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold" fill="#334155">Football</text>
+  <text x="340" y="325" text-anchor="middle" font-family="Arial" font-size="9" fill="#64748b">Vice-Captain</text>
+  
+  <!-- 2024 Events -->
+  <circle cx="500" cy="140" r="8" fill="#f97316" stroke="white" stroke-width="2"/>
+  <text x="500" y="120" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold" fill="#334155">SJPO 2024</text>
+  <text x="500" y="105" text-anchor="middle" font-family="Arial" font-size="9" fill="#64748b">Silver</text>
+  
+  <circle cx="500" cy="100" r="8" fill="#8b5cf6" stroke="white" stroke-width="2"/>
+  <text x="500" y="80" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold" fill="#334155">SMO 2024</text>
+  <text x="500" y="65" text-anchor="middle" font-family="Arial" font-size="9" fill="#64748b">Bronze (Open)</text>
+  
+  <circle cx="500" cy="280" r="8" fill="#ec4899" stroke="white" stroke-width="2"/>
+  <text x="500" y="310" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold" fill="#334155">PhOTON</text>
+  <text x="500" y="325" text-anchor="middle" font-family="Arial" font-size="9" fill="#64748b">Advanced Physics</text>
+  
+  <!-- 2025 Events -->
+  <circle cx="660" cy="80" r="12" fill="#fbbf24" stroke="white" stroke-width="3"/>
+  <text x="660" y="55" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#334155">SPhL 2025</text>
+  <text x="660" y="40" text-anchor="middle" font-family="Arial" font-size="9" fill="#64748b">Gold (6th)</text>
+  
+  <circle cx="660" cy="140" r="8" fill="#ef4444" stroke="white" stroke-width="2"/>
+  <text x="660" y="120" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold" fill="#334155">NTU-NUS</text>
+  <text x="660" y="105" text-anchor="middle" font-family="Arial" font-size="9" fill="#64748b">Research (NRP)</text>
+  
+  <circle cx="660" cy="280" r="8" fill="#3b82f6" stroke="white" stroke-width="2"/>
+  <text x="660" y="310" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold" fill="#334155">Orientation</text>
+  <text x="660" y="325" text-anchor="middle" font-family="Arial" font-size="9" fill="#64748b">Group Leader</text>
+  
+  <!-- Legend -->
+  <rect x="150" y="360" width="600" height="30" fill="white" stroke="#e2e8f0" rx="5"/>
+  
+  <circle cx="170" cy="375" r="6" fill="#f97316"/>
+  <text x="185" y="380" font-family="Arial" font-size="10" fill="#334155">Physics Olympiad</text>
+  
+  <circle cx="290" cy="375" r="6" fill="#8b5cf6"/>
+  <text x="305" y="380" font-family="Arial" font-size="10" fill="#334155">Math Olympiad</text>
+  
+  <circle cx="400" cy="375" r="6" fill="#fbbf24"/>
+  <text x="415" y="380" font-family="Arial" font-size="10" fill="#334155">Physics League</text>
+  
+  <circle cx="520" cy="375" r="6" fill="#3b82f6"/>
+  <text x="535" y="380" font-family="Arial" font-size="10" fill="#334155">Leadership</text>
+  
+  <circle cx="620" cy="375" r="6" fill="#ef4444"/>
+  <text x="635" y="380" font-family="Arial" font-size="10" fill="#334155">Research</text>
+  
+  <circle cx="710" cy="375" r="6" fill="#ec4899"/>
+  <text x="725" y="380" font-family="Arial" font-size="10" fill="#334155">Special Programme</text>
+</svg>
